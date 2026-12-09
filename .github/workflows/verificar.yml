@@ -13,9 +13,10 @@ permissions:
 jobs:
   enlaces:
     name: enlaces
-    # Guarda contra forks: el runner es propio; sólo corre para ramas de este mismo repositorio.
+    # Guarda contra forks: sólo corre para ramas de este mismo repositorio.
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: [self-hosted, ci-hdcm]
+    # Runner de GitHub: el repositorio es público y no corre en máquinas propias.
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Traer el árbol
