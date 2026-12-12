@@ -6,7 +6,7 @@ status: vigente
 origin: agent
 confidence: alta
 owner: fernando
-last_review: 2026-08-02
+last_review: 2026-12-12
 audience: [humans, agents]
 traces:
   - RGH-INSTALL   # Repos-Docker/Docker.RunnerGitHub/Guides/Runner-GitHub-Docker-Installer-Guide.md
@@ -19,7 +19,7 @@ traces:
 Este documento extrae, del único `*-Docker-Installer-Guide.md` redactado hasta hoy
 —[`Runner-GitHub-Docker-Installer-Guide.md`](../../../../../../../../Repos-Docker/Docker.RunnerGitHub/Guides/Runner-GitHub-Docker-Installer-Guide.md),
 742 líneas—, las **reglas constructivas** que debe respetar un agente IA al redactar las guías
-equivalentes de los demás contenedores del host `i7infra` (`Docker.Web.Portal`, `Docker.Utils`,
+equivalentes de los demás contenedores del host de infraestructura (`Docker.Web.Portal`, `Docker.Utils`,
 `Docker.NVR.Server`, y los que se agreguen).
 
 Las reglas se agrupan en cuatro planos: **identidad** (nomenclatura y metadatos), **estructura**
@@ -452,7 +452,7 @@ Las fuentes documentales se citan **con fecha de consulta**: «(consultado 2026-
 cada ítem declara, en negrita, **qué** no se verificó, seguido de **por qué** no se pudo y **qué
 riesgo** implica:
 
-> **Reserva DHCP de `192.168.1.120` y `.121`**: no se inspeccionó la configuración del router. Si
+> **Reserva DHCP de `<IP-reservada-1>` y `<IP-reservada-2>`**: no se inspeccionó la configuración del router. Si
 > esas IPs están dentro del rango dinámico, hay riesgo de conflicto (**O-10** del host). Tampoco
 > se pudo comprobar por `ping` desde el host: macvlan aísla al host de sus propios contenedores.
 
@@ -495,7 +495,7 @@ coma (`2,36 GB`), coherentes con el español del documento.
 
 | Marca | Uso | Ejemplo |
 |-------|-----|---------|
-| `` `code` `` | Todo identificador literal: rutas, archivos, variables, comandos, nombres de contenedor e imagen, etiquetas, códigos de error | `` `EPHEMERAL=true` ``, `` `192.168.1.120` `` |
+| `` `code` `` | Todo identificador literal: rutas, archivos, variables, comandos, nombres de contenedor e imagen, etiquetas, códigos de error | `` `EPHEMERAL=true` ``, `` `192.0.2.10` `` |
 | **Negrita** | El dato accionable o el veredicto de la frase; nunca frases enteras | «**un solo job**», «**No aplicado**» |
 | *Cursiva* | Elementos de la interfaz de un producto externo y términos citados en otro idioma | *Settings → Actions → Runners*, *runner group* |
 | « » | Cita textual de una fuente | «Self-hosted runners should **almost never**…» |

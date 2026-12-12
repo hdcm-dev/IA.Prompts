@@ -4,6 +4,12 @@ Registro de cambios del framework de prompting. Formato basado en [Keep a Change
 
 ---
 
+## [1.18.1] — 2026-12-12
+
+### Cambiado
+
+- **`PromptFramework/Rules/Rules-Docker-Installer-Guide.md`**: sin el nombre del host ni IP de la red de la casa, porque el repositorio es público. El host pasa a «el host de infraestructura». La reserva DHCP del ejemplo de RC-23 pasa a los marcadores `<IP-reservada-1>` y `<IP-reservada-2>`. El ejemplo de la tabla de formato usa `192.0.2.10`, del rango de documentación (RFC 5737). Las reglas no cambian.
+
 ## [1.18.0] — 2026-11-19
 
 ### Agregado
